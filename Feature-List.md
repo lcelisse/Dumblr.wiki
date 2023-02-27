@@ -9,7 +9,7 @@
 * Logged in users can submit posts with pictures.
 * Logged in users can edit and delete their own posts.
 * All users can view other users' posts.
-* Can post quotes, images, regular text and links.
+* Can post images and regular text
 3. Comments
 * Logged in users can post comments on posts.
 * Logged in users can delete their own comments.
