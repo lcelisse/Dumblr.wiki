@@ -15,16 +15,14 @@
 * Logged in users can delete their own comments.
 * All users can view the comments on a post
 
-# Future Features
 4. Following
 * Logged in users can follow and unfollow other users.
 * Logged in users can view their followers and who they follow.
 
 5. Likes
 * Logged in users can like and unlike posts
+
 # Bonus Features
 6. User Page
 * Shows all the user post
 * User will be able to make certain edits to the own users blog
-7. Reblog
-* Logged in user will be able to repost another users post on their page
