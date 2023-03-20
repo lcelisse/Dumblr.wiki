@@ -62,3 +62,17 @@
 
 ### User Can Delete The Comment
 * I am only allowed to delete post that I created and I must be logged in as well
+
+# Likes
+### Users Can Like post when logged in
+### Users Can view who liked a post whether they're logged in or out 
+
+# Following/ Unfollowing
+### Users Can follow and unfollow each other
+* you must be logged in
+* only you can view who you are following
+
+# Users Profile
+### Users Can Create Comments On a Post
+* you can add a title and a biography as well as adding a header and profile picture
+* anyone can view your profile page even if they are logged out
